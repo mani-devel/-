@@ -1,0 +1,9 @@
+node_modules/
+.env
+sessions/
+shadowmd/pairing/
+pairing.json
+*.log
+.DS_Store
+database/antidelete-media/
+sticker/sound/cache/
